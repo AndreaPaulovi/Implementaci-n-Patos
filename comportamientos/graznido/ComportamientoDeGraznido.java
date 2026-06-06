@@ -1,6 +1,5 @@
 package comportamientos.graznido;
 
-public interface ComportamientoGraznido {
-
+public interface ComportamientoDeGraznido {
     void quack();
 }

@@ -1,5 +1,5 @@
 package comportamientos.vuelo;
-public interface ComportamientoDeVuelo {
 
+public interface ComportamientoDeVuelo {
     void volar();
 }
